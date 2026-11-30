@@ -1,0 +1,7 @@
+services:
+  predictive-maintenance:
+    build: .
+    container_name: predictive-maintenance-dashboard
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
